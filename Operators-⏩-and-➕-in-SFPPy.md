@@ -9,6 +9,8 @@ SFPPy enables sophisticated mass transfer simulations in food packaging systems 
 
 These operators simplify simulations while maintaining full control over the process.
 
+> Note: the transfer of food contact conditions `food >> material` can be also represented as ``food @ material``.
+
 ---
 
 ## **1. The ➕ Operator: Layer Combination and Result Merging**
@@ -46,6 +48,11 @@ The `>>` operator simplifies **sequential simulations**, ensuring automatic prop
 
 ```python
 mypackaging >> myfood >> mymaterial >> myfood
+```
+or equivalently
+
+```python
+mypackaging @ myfood >> mymaterial >> myfood
 ```
 
 This executes:

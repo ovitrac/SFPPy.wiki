@@ -79,8 +79,11 @@ $$
 $$
 
 where $A$ and $B$ are constants.
+
 > Since $P’$ is defined based on differences, we can set $B = 0$ without affecting predictions.
+
 ***
+
 ### Definition and Range of $P’$
 -	$P’$ is designed to be a bounded measure of polarity, ranging from 0 (highly hydrophobic substances) to 10.2 (water, the most polar reference).
 -	It follows that:
@@ -93,8 +96,8 @@ where choosing $A = 1$ leads to:
 
 $$
 \alpha = \frac{1}{(P'_w - P'_o)}
-
 $$
+
 > Empirical fitting suggests $\alpha \approx 0.14$.
 > To ensure a smooth and bounded prediction of $P’$, we approximate it using a second-degree polynomial regression:
 

@@ -17,16 +17,20 @@ $$
 
 where $E_i$ and $E_k$ are the cohesive energies of $i$ and $k$, respectively. The empirical coefficient 0.34 is derived from experimental data.
 
-#### References
-> -	Guillaume Gillet, Olivier Vitrac, and Stéphane Desobry
->	Prediction of Solute Partition Coefficients between Polyolefins and Alcohols Using a Generalized Flory−Huggins Approach
->	*Industrial & Engineering Chemistry Research* **2009** 48 (11), 5285-5301
->	https://doi.org/10.1021/ie801141h
-> - Thomas Brouwer and Boelo Schuur
->	Model Performances Evaluated for Infinite Dilution Activity Coefficients Prediction at 298.15 K
->	*Industrial & Engineering Chemistry Research* **2019** 58 (20), 8903-8914
->	https://doi.org/10.1021/acs.iecr.9b00727
+>> References
+>> 
+>> -	Guillaume Gillet, Olivier Vitrac, and Stéphane Desobry
+>>	Prediction of Solute Partition Coefficients between Polyolefins and Alcohols Using a Generalized Flory−Huggins Approach
+>>	*Industrial & Engineering Chemistry Research* **2009** 48 (11), 5285-5301
+>>	https://doi.org/10.1021/ie801141h
+>>
+>> - Thomas Brouwer and Boelo Schuur
+>>	Model Performances Evaluated for Infinite Dilution Activity Coefficients Prediction at 298.15 K
+>>	*Industrial & Engineering Chemistry Research* **2019** 58 (20), 8903-8914
+>>	https://doi.org/10.1021/acs.iecr.9b00727
+
 ***
+
 ### Derivation of the Polarity Index ($P’$) from logP
 Since $logP$ values include a significant entropic contribution, particularly for large substances, this effect is removed using the same FH theory.
 For solute $i$, $logP$ is related to the octanol-water partition coefficient $lnK_{i,o/w}$ at infinite dulution:
@@ -101,10 +105,10 @@ $$
 where $V_i$ is estimated using Miller’s empirical formula:
 
 $$
-V_i \approx 0.997 \cdot M^{1.03}
+V_i = f\left(M_i\right) \approx 0.997 \cdot M_i^{1.03}
 $$
 
-with $M$ in $g \cdot mol^{-1}$ and $V_i$ in $cm^3 \cdot mol^{-1}$.
+with $M_i$ in $g \cdot mol^{-1}$ and $V_i$ in $cm^3 \cdot mol^{-1}$.
 
 ***
 
@@ -116,6 +120,7 @@ with $M$ in $g \cdot mol^{-1}$ and $V_i$ in $cm^3 \cdot mol^{-1}$.
 
 ### Application to Activity Coefficients
 Once $P’$ is derived, it can be used to estimate activity coefficients:
+
 $$
 \gamma_{i,k} \approx \chi_{i+k} +1 - \left(r_{i,k} - n(r_{i,k})\right) \\
 \approx \alpha \times [\hat{P’}(logP_i,V_i) - \hat{P’}(logP_k,V_k)] ^ 2  + 1 - \left(r_{i,k} - n(r_{i,k})\right) 
@@ -134,18 +139,22 @@ $$
 n(r) = \frac{r-5}{r}
 $$
 
->>References
->•	Guillaume Gillet, Olivier Vitrac, and Stéphane Desobry
->Prediction of Partition Coefficients of Plastic Additives between Packaging Materials and Food Simulants
->*Industrial & Engineering Chemistry Research* **2010** 49 (16), 7263-7280
->https://doi.org/10.1021/ie9010595
+>> References
+>> 
+>>	Guillaume Gillet, Olivier Vitrac, and Stéphane Desobry
+>> Prediction of Partition Coefficients of Plastic Additives between Packaging Materials and Food Simulants
+>> *Industrial & Engineering Chemistry Research* **2010** 49 (16), 7263-7280
+>> https://doi.org/10.1021/ie9010595
 
 ***
 
 ### Summary
 ✔ The methodology is theoretically well-founded and aligns with FH theory.
+
 ✔ It provides a practical way to estimate activity coefficients without requiring direct cohesive energy measurements.
+
 ✔ It accounts for entropy corrections, making $P’$ a more transferable descriptor.
+
 ✔ The polynomial fit is simple and efficient, but its generalization across all chemical systems remains to be tested.
 
 - $P’$ is introduced as a polarity index replacing cohesive energy terms in FH calculations.
@@ -157,5 +166,7 @@ $$
 
 ### Outlook
 ⚠ More validation is needed, especially for extreme cases (very high or low $logP$) and polymers.
+
 ⚠ Alternative functional forms for $P’$ may improve accuracy.
-⚠ The empirical scaling factor ($\alpha$) and correction function ($n(r)$) should be tested for robustness.# 
+
+⚠ The empirical scaling factor ($\alpha$) and correction function ($n(r)$) should be tested for robustness.

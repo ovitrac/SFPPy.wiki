@@ -8,9 +8,11 @@ This document presents a **✅ generalized method** based on **Flory-Huggins the
 ### Objective
 
 The goal is to establish a qualitative correlation between an approximate “polarity index” ($P’$) and the octanol-water partition coefficient ($logP$) for small organic molecules ($i$), using the Flory-Huggins (FH) theory of mixtures. The polarity index $P’$ is introduced as an alternative to the square root of molar cohesive energies $\sqrt{E}$ in the approximation of FH interaction parameters for a solute $i$ in a fluid or polymer phase $k$:
+
 $$
          \chi_{i+k} \approx 0.34 \times (\sqrt{E_i} - \sqrt{E_k}) ^ 2
 $$
+
 where $E_i$ and $E_k$ are the cohesive energies of $i$ and $k$, respectively. The empirical coefficient 0.34 is derived from experimental data.
 
 #### References

@@ -587,8 +587,11 @@ Having a computational engine that choose properties and assumptions instead of 
 -  **best option**: use `layerLink` objects (from `patankar.layer`) to enforce any $D$ and $k$ values for a specific layer (they are more general and manage also applicable to $C_0$, $l$, $T$…).
 
   > this methodology offers fine tunning at the level of each layer (one layer can use a model not the other).
-  > `D = layerLink("D", indices=0, values=some value)  # Create link for D`
-  > `object.Dlink = D  # Attach links to object`
+
+  ```python
+  D = layerLink("D", indices=0, values=some value)  # Create link for D
+  object.Dlink = D  # Attach links to object
+  ```
 
 - use a generic `layer` instance (from module`pantankar.layer`) instead of a recognized polymer (LDPE, PP, PS, PET…)
 
@@ -599,8 +602,8 @@ Having a computational engine that choose properties and assumptions instead of 
 - **easy option**: define a user `Dmodel` (it is initialized to “default”) or `kmodel` (it is initialized to “default”). For example, a dummy model returning `None` for any input will force the computational engine to use the values of $D$ and $k$ set with `myobject.D=...` or `myobject.k=...`
 
   ```python
-   myobject.Dmodel=lambda *args, **kwargs: None # to force values set with myobject.D=
-   myobject.kmodel=lambda *args, **kwargs: None # to force values set with myobject.k=
+   myobject.Dmodel=lambda *args, **kwargs: None # to force values set with myobject.D=...
+   myobject.kmodel=lambda *args, **kwargs: None # to force values set with myobject.k=...
   ```
 
 - **less recommended**: modify the model precedence rules used by the class `migrant` from `patankar.loadpubchem`.

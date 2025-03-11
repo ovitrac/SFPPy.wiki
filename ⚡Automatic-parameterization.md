@@ -579,3 +579,16 @@ print('k0 for ',m[3].compound," = ",contactmedium.update(migrant=m[3]).k0)
     k0 for  Irganox 1076  =  [0.63893733]
 
 ***
+
+## Last words
+
+Having a computational engine that choose properties and assumptions instead of you can be really annoying. You have several options to circumvent the rules:
+
+-  **best option**: use `layerLink` objects (from `patankar.layer`) to enforce any $D$ and $k$ values for a specific layer (they are more general and manage also applicable to $C_0$, $l$, $T$…)
+- use a generic `layer` instance (from module`pantankar.layer`) instead of a recognized polymer (LDPE, PP, PS, PET…)
+- use a generic `foodlayer` instance (from module `patankar.food`) instead of a recognized food simulant (ethanol, water…)
+- do not incorporate a migrant/substance into the `layer` and `food layer` 
+- **less recommended**: modify the model precedence rules used by the class `migrant` from `patankar.loadpubchem`.
+- a bit more complicated: add your own models in `patankar.property` (follows instructions and examples inside)
+
+***

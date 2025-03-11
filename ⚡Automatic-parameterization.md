@@ -19,7 +19,7 @@ else:
     sys.path.append(SFPPy_path)
 ```
 
-    Add SFPPy path '/home/olivi/natacha/python' to sys.path.
+    Add SFPPy path '/replace/it/by/your/path' to sys.path.
 
 
 ## Let's define four migrants: $i=0..3$ <small>(Python indexing)</small>

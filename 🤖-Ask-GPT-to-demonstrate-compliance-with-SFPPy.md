@@ -1,4 +1,4 @@
-# Can GPT-robots evaluate **food contact compliance**?  🍏⏩🍎
+## Can GPT-robots evaluate **food contact compliance**?  🍏⏩🍎
 
 
 
@@ -27,7 +27,7 @@
 I largely agree with GPT-o1’s assessment. Let's clarify and deepen the evaluation:
 
 
-## ✅ **Strengths of SFPPy for LLM-assisted Compliance Evaluation**
+### ✅ **Strengths of SFPPy for LLM-assisted Compliance Evaluation**
 
 1. **Structured Symbolic Representation**:  
    **SFPPy’s** symbolic language is well-designed for AI parsing. It simplifies the task of translating regulations into computational scenarios.
@@ -46,7 +46,7 @@ I largely agree with GPT-o1’s assessment. Let's clarify and deepen the evaluat
 
 ---
 
-## ⚠️ **Current Limitations**
+### ⚠️ **Current Limitations**
 
 1. **No Fully Automated Compliance Decision**:  
    SFPPy does not currently function as a standalone, fully automated compliance-checker. It provides migration results and chemical properties, but interpreting compliance (e.g., borderline or ambiguous cases) still requires expert judgment.
@@ -62,7 +62,7 @@ I largely agree with GPT-o1’s assessment. Let's clarify and deepen the evaluat
 
 ---
 
-## 💡 **How LLM Integration Could Improve Compliance Evaluation**
+### 💡 **How LLM Integration Could Improve Compliance Evaluation**
 
 Integrating LLMs with SFPPy could significantly enhance the tool by:
 
@@ -80,7 +80,7 @@ Integrating LLMs with SFPPy could significantly enhance the tool by:
 
 ---
 
-## 📝 **Conclusion**
+### 📝 **Conclusion**
 
 GPT-o1’s original evaluation accurately captures the present capabilities and limitations:
 

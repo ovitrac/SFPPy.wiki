@@ -16,6 +16,7 @@
 >
 > * **No**, they **do not** provide a complete “one-click” compliance tool on their own. They **require** additional inputs for borderline cases, mass transfer interpretation, and potential expansions to handle regional regulations and multi-substance constraints..*”
 
+---
 
 
 > [!NOTE]
